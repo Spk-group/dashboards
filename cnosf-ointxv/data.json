@@ -1,8 +1,81 @@
 {
  "client": "CNOSF",
- "maj": "2026-12-09T20:28:03+01:00",
- "campagnes": [],
- "quotidien": [],
- "plateformes": [],
- "ensembles": []
+ "maj": "2026-12-10T22:25:24+01:00",
+ "campagnes": [
+  {
+   "reseau": "Meta",
+   "campaign_id": "120253815445060717",
+   "campagne": "SPK0654_Sponsorisation LGB 2026",
+   "libelle": "Sponsorisation LGB 2026",
+   "objectif": "Trafic",
+   "statut": "En diffusion",
+   "debut": "2026-12-10",
+   "fin": "2027-01-13",
+   "budget": 500.0,
+   "depense": 4.77,
+   "impressions": 1735,
+   "couverture": 1621,
+   "clics_lien": 47,
+   "lectures_video": 0,
+   "vues_video": 0,
+   "engagements": 52,
+   "frequence": 1.07,
+   "maj": "2026-12-10T22:25:24+01:00"
+  }
+ ],
+ "quotidien": [
+  {
+   "date": "2026-12-10",
+   "reseau": "Meta",
+   "campaign_id": "120253815445060717",
+   "libelle": "Sponsorisation LGB 2026",
+   "depense": 4.77,
+   "impressions": 1735,
+   "couverture": 1621,
+   "clics_lien": 47,
+   "lectures_video": 0,
+   "vues_video": 0,
+   "engagements": 52
+  }
+ ],
+ "plateformes": [
+  {
+   "plateforme": "Facebook",
+   "reseau": "Meta",
+   "depense": 3.83,
+   "impressions": 1460,
+   "couverture": 1349,
+   "clics_lien": 37,
+   "vues_video": 0,
+   "engagements": 38
+  },
+  {
+   "plateforme": "Instagram",
+   "reseau": "Meta",
+   "depense": 0.94,
+   "impressions": 275,
+   "couverture": 256,
+   "clics_lien": 10,
+   "vues_video": 0,
+   "engagements": 14
+  }
+ ],
+ "ensembles": [
+  {
+   "ensemble_id": "120253815445040717",
+   "reseau": "Meta",
+   "campaign_id": "120253815445060717",
+   "ensemble": "Teaser d'annonces",
+   "publicite": "Carrousel A / Carrousel B",
+   "budget": 500.0,
+   "depense": 4.77,
+   "impressions": 1735,
+   "couverture": 1623,
+   "clics_lien": 47,
+   "lectures_video": 0,
+   "vues_video": 0,
+   "engagements": 52,
+   "frequence": 1.07
+  }
+ ]
 }
