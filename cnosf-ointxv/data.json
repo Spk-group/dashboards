@@ -1,6 +1,6 @@
 {
  "client": "CNOSF",
- "maj": "2026-12-11T23:27:13+01:00",
+ "maj": "2026-12-12T22:05:21+01:00",
  "campagnes": [
   {
    "reseau": "Meta",
@@ -12,15 +12,15 @@
    "debut": "2026-12-10",
    "fin": "2027-01-13",
    "budget": 500.0,
-   "depense": 20.72,
-   "impressions": 8288,
-   "couverture": 6588,
-   "clics_lien": 294,
+   "depense": 36.26,
+   "impressions": 14957,
+   "couverture": 9870,
+   "clics_lien": 540,
    "lectures_video": 0,
    "vues_video": 0,
-   "engagements": 345,
-   "frequence": 1.26,
-   "maj": "2026-12-11T23:27:13+01:00"
+   "engagements": 627,
+   "frequence": 1.52,
+   "maj": "2026-12-12T22:05:21+01:00"
   }
  ],
  "quotidien": [
@@ -42,35 +42,48 @@
    "reseau": "Meta",
    "campaign_id": "120253815445060717",
    "libelle": "Sponsorisation LGB 2026",
-   "depense": 15.44,
-   "impressions": 6396,
-   "couverture": 5059,
-   "clics_lien": 234,
+   "depense": 15.96,
+   "impressions": 6572,
+   "couverture": 5223,
+   "clics_lien": 241,
    "lectures_video": 0,
    "vues_video": 0,
-   "engagements": 279
+   "engagements": 286
+  },
+  {
+   "date": "2026-12-12",
+   "reseau": "Meta",
+   "campaign_id": "120253815445060717",
+   "libelle": "Sponsorisation LGB 2026",
+   "depense": 15.02,
+   "impressions": 6493,
+   "couverture": 4961,
+   "clics_lien": 239,
+   "lectures_video": 0,
+   "vues_video": 0,
+   "engagements": 275
   }
  ],
  "plateformes": [
   {
    "plateforme": "Facebook",
    "reseau": "Meta",
-   "depense": 18.16,
-   "impressions": 7391,
-   "couverture": 5779,
-   "clics_lien": 259,
+   "depense": 33.11,
+   "impressions": 13792,
+   "couverture": 8888,
+   "clics_lien": 499,
    "vues_video": 0,
-   "engagements": 284
+   "engagements": 546
   },
   {
    "plateforme": "Instagram",
    "reseau": "Meta",
-   "depense": 2.45,
-   "impressions": 897,
-   "couverture": 762,
-   "clics_lien": 35,
+   "depense": 3.15,
+   "impressions": 1165,
+   "couverture": 937,
+   "clics_lien": 41,
    "vues_video": 0,
-   "engagements": 61
+   "engagements": 81
   }
  ],
  "ensembles": [
@@ -81,14 +94,14 @@
    "ensemble": "Teaser d'annonces",
    "publicite": "Carrousel A / Carrousel B",
    "budget": 500.0,
-   "depense": 20.72,
-   "impressions": 8288,
-   "couverture": 6561,
-   "clics_lien": 294,
+   "depense": 36.26,
+   "impressions": 14957,
+   "couverture": 9870,
+   "clics_lien": 540,
    "lectures_video": 0,
    "vues_video": 0,
-   "engagements": 343,
-   "frequence": 1.26
+   "engagements": 627,
+   "frequence": 1.52
   }
  ]
 }
