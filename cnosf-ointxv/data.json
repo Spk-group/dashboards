@@ -1,6 +1,6 @@
 {
  "client": "CNOSF",
- "maj": "2026-12-15T00:31:36+01:00",
+ "maj": "2026-12-16T02:36:04+01:00",
  "campagnes": [
   {
    "reseau": "Meta",
@@ -12,15 +12,15 @@
    "debut": "2026-12-10",
    "fin": "2027-01-13",
    "budget": 2245.0,
-   "depense": 152.06,
-   "impressions": 54060,
-   "couverture": 38486,
-   "clics_lien": 2485,
+   "depense": 301.38,
+   "impressions": 96166,
+   "couverture": 69707,
+   "clics_lien": 3048,
    "lectures_video": 0,
    "vues_video": 0,
-   "engagements": 2833,
-   "frequence": 1.4,
-   "maj": "2026-12-15T00:31:36+01:00"
+   "engagements": 4114,
+   "frequence": 1.38,
+   "maj": "2026-12-16T02:36:04+01:00"
   }
  ],
  "quotidien": [
@@ -81,48 +81,61 @@
    "reseau": "Meta",
    "campaign_id": "120253815445060717",
    "libelle": "Sponsorisation LGB 2026",
-   "depense": 96.48,
-   "impressions": 29948,
-   "couverture": 26709,
-   "clics_lien": 1572,
+   "depense": 96.8,
+   "impressions": 30041,
+   "couverture": 26764,
+   "clics_lien": 1576,
    "lectures_video": 0,
    "vues_video": 0,
-   "engagements": 1780
+   "engagements": 1785
   },
   {
    "date": "2026-12-15",
    "reseau": "Meta",
    "campaign_id": "120253815445060717",
    "libelle": "Sponsorisation LGB 2026",
-   "depense": 0.15,
-   "impressions": 51,
-   "couverture": 38,
-   "clics_lien": 0,
+   "depense": 146.54,
+   "impressions": 41474,
+   "couverture": 35035,
+   "clics_lien": 547,
    "lectures_video": 0,
    "vues_video": 0,
-   "engagements": 1
+   "engagements": 1255
+  },
+  {
+   "date": "2026-12-16",
+   "reseau": "Meta",
+   "campaign_id": "120253815445060717",
+   "libelle": "Sponsorisation LGB 2026",
+   "depense": 2.61,
+   "impressions": 590,
+   "couverture": 564,
+   "clics_lien": 12,
+   "lectures_video": 0,
+   "vues_video": 0,
+   "engagements": 22
   }
  ],
  "plateformes": [
   {
-   "plateforme": "Facebook",
-   "reseau": "Meta",
-   "depense": 127.96,
-   "impressions": 45872,
-   "couverture": 31989,
-   "clics_lien": 2284,
-   "vues_video": 0,
-   "engagements": 2424
-  },
-  {
    "plateforme": "Instagram",
    "reseau": "Meta",
-   "depense": 24.1,
-   "impressions": 8188,
-   "couverture": 6823,
-   "clics_lien": 201,
+   "depense": 173.17,
+   "impressions": 50212,
+   "couverture": 38804,
+   "clics_lien": 760,
    "vues_video": 0,
-   "engagements": 409
+   "engagements": 1686
+  },
+  {
+   "plateforme": "Facebook",
+   "reseau": "Meta",
+   "depense": 128.21,
+   "impressions": 45954,
+   "couverture": 32067,
+   "clics_lien": 2288,
+   "vues_video": 0,
+   "engagements": 2428
   }
  ],
  "ensembles": [
@@ -149,14 +162,14 @@
    "ensemble": "Carrousel KMSP",
    "publicite": "Carrousel J+1",
    "budget": 1745.0,
-   "depense": 93.38,
-   "impressions": 28273,
-   "couverture": 25531,
-   "clics_lien": 1532,
+   "depense": 242.7,
+   "impressions": 70379,
+   "couverture": 58400,
+   "clics_lien": 2095,
    "lectures_video": 0,
    "vues_video": 0,
-   "engagements": 1729,
-   "frequence": 1.11
+   "engagements": 3010,
+   "frequence": 1.21
   }
  ]
 }
