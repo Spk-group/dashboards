@@ -1,7 +1,27 @@
 {
  "client": "CNOSF",
- "maj": "2026-12-16T17:19:51+01:00",
+ "maj": "2026-12-17T12:56:29+01:00",
  "campagnes": [
+  {
+   "reseau": "Meta",
+   "campaign_id": "120253903584460717",
+   "campagne": "SPK0654_Sponsorisation LGB 2026 (ENG)",
+   "libelle": "Sponsorisation LGB 2026 (ENG)",
+   "objectif": "Interactions",
+   "statut": "En diffusion",
+   "debut": "2026-12-17",
+   "fin": "2026-12-23",
+   "budget": 1000.0,
+   "depense": 10.13,
+   "impressions": 1849,
+   "couverture": 1376,
+   "clics_lien": 6,
+   "lectures_video": 1427,
+   "vues_video": 22,
+   "engagements": 363,
+   "frequence": 1.34,
+   "maj": "2026-12-17T12:56:29+01:00"
+  },
   {
    "reseau": "Meta",
    "campaign_id": "120253815445060717",
@@ -12,15 +32,15 @@
    "debut": "2026-12-10",
    "fin": "2027-01-13",
    "budget": 2245.0,
-   "depense": 390.66,
-   "impressions": 121437,
-   "couverture": 83887,
-   "clics_lien": 3273,
+   "depense": 559.45,
+   "impressions": 170283,
+   "couverture": 110144,
+   "clics_lien": 3703,
    "lectures_video": 0,
    "vues_video": 0,
-   "engagements": 4633,
-   "frequence": 1.45,
-   "maj": "2026-12-16T17:19:51+01:00"
+   "engagements": 5539,
+   "frequence": 1.55,
+   "maj": "2026-12-17T12:56:29+01:00"
   }
  ],
  "quotidien": [
@@ -95,7 +115,7 @@
    "campaign_id": "120253815445060717",
    "libelle": "Sponsorisation LGB 2026",
    "depense": 146.63,
-   "impressions": 41489,
+   "impressions": 41490,
    "couverture": 35035,
    "clics_lien": 547,
    "lectures_video": 0,
@@ -107,31 +127,57 @@
    "reseau": "Meta",
    "campaign_id": "120253815445060717",
    "libelle": "Sponsorisation LGB 2026",
-   "depense": 91.8,
-   "impressions": 25845,
-   "couverture": 20971,
-   "clics_lien": 237,
+   "depense": 187.97,
+   "impressions": 53854,
+   "couverture": 41546,
+   "clics_lien": 477,
    "lectures_video": 0,
    "vues_video": 0,
-   "engagements": 541
+   "engagements": 1090
+  },
+  {
+   "date": "2026-12-17",
+   "reseau": "Meta",
+   "campaign_id": "120253815445060717",
+   "libelle": "Sponsorisation LGB 2026",
+   "depense": 72.62,
+   "impressions": 20836,
+   "couverture": 18900,
+   "clics_lien": 190,
+   "lectures_video": 0,
+   "vues_video": 0,
+   "engagements": 357
+  },
+  {
+   "date": "2026-12-17",
+   "reseau": "Meta",
+   "campaign_id": "120253903584460717",
+   "libelle": "Sponsorisation LGB 2026 (ENG)",
+   "depense": 10.13,
+   "impressions": 1849,
+   "couverture": 1376,
+   "clics_lien": 6,
+   "lectures_video": 1427,
+   "vues_video": 22,
+   "engagements": 363
   }
  ],
  "plateformes": [
   {
    "plateforme": "Instagram",
    "reseau": "Meta",
-   "depense": 261.83,
-   "impressions": 75259,
-   "couverture": 54099,
-   "clics_lien": 989,
-   "vues_video": 0,
-   "engagements": 2209
+   "depense": 441.06,
+   "impressions": 126080,
+   "couverture": 81257,
+   "clics_lien": 1421,
+   "vues_video": 22,
+   "engagements": 3474
   },
   {
    "plateforme": "Facebook",
    "reseau": "Meta",
-   "depense": 128.83,
-   "impressions": 46178,
+   "depense": 128.52,
+   "impressions": 46052,
    "couverture": 32067,
    "clics_lien": 2288,
    "vues_video": 0,
@@ -139,6 +185,22 @@
   }
  ],
  "ensembles": [
+  {
+   "ensemble_id": "120253903584480717",
+   "reseau": "Meta",
+   "campaign_id": "120253903584460717",
+   "ensemble": "Interêt Biathlon",
+   "publicite": "Vidéo Master",
+   "budget": 1000.0,
+   "depense": 10.13,
+   "impressions": 1849,
+   "couverture": 1376,
+   "clics_lien": 6,
+   "lectures_video": 1567,
+   "vues_video": 25,
+   "engagements": 400,
+   "frequence": 1.34
+  },
   {
    "ensemble_id": "120253815445040717",
    "reseau": "Meta",
@@ -162,14 +224,14 @@
    "ensemble": "Carrousel KMSP",
    "publicite": "Carrousel J+1",
    "budget": 1745.0,
-   "depense": 331.98,
-   "impressions": 95650,
-   "couverture": 74125,
-   "clics_lien": 2320,
+   "depense": 500.77,
+   "impressions": 144496,
+   "couverture": 99861,
+   "clics_lien": 2755,
    "lectures_video": 0,
    "vues_video": 0,
-   "engagements": 3529,
-   "frequence": 1.29
+   "engagements": 4436,
+   "frequence": 1.45
   }
  ]
 }
