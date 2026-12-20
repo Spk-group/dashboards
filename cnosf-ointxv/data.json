@@ -1,6 +1,6 @@
 {
  "client": "CNOSF",
- "maj": "2026-12-19T12:02:30+01:00",
+ "maj": "2026-12-20T12:13:21+01:00",
  "campagnes": [
   {
    "reseau": "Meta",
@@ -12,15 +12,15 @@
    "debut": "2026-12-17",
    "fin": "2026-12-23",
    "budget": 1000.0,
-   "depense": 314.51,
-   "impressions": 46395,
-   "couverture": 24412,
-   "clics_lien": 196,
-   "lectures_video": 38588,
-   "vues_video": 745,
-   "engagements": 10326,
-   "frequence": 1.9,
-   "maj": "2026-12-19T12:02:30+01:00"
+   "depense": 472.92,
+   "impressions": 69140,
+   "couverture": 31432,
+   "clics_lien": 272,
+   "lectures_video": 57582,
+   "vues_video": 1079,
+   "engagements": 15006,
+   "frequence": 2.2,
+   "maj": "2026-12-20T12:13:21+01:00"
   },
   {
    "reseau": "Meta",
@@ -32,15 +32,15 @@
    "debut": "2026-12-10",
    "fin": "2027-01-13",
    "budget": 5265.0,
-   "depense": 1177.65,
-   "impressions": 332472,
-   "couverture": 188890,
-   "clics_lien": 6638,
-   "lectures_video": 40224,
-   "vues_video": 969,
-   "engagements": 20919,
-   "frequence": 1.76,
-   "maj": "2026-12-19T12:02:30+01:00"
+   "depense": 1607.31,
+   "impressions": 452570,
+   "couverture": 250586,
+   "clics_lien": 9752,
+   "lectures_video": 89613,
+   "vues_video": 1899,
+   "engagements": 38011,
+   "frequence": 1.81,
+   "maj": "2026-12-20T12:13:21+01:00"
   }
  ],
  "quotidien": [
@@ -167,12 +167,12 @@
    "campaign_id": "120253815445060717",
    "libelle": "Sponsorisation LGB 2026",
    "depense": 291.11,
-   "impressions": 79535,
+   "impressions": 79539,
    "couverture": 65155,
    "clics_lien": 1199,
-   "lectures_video": 17254,
+   "lectures_video": 17255,
    "vues_video": 369,
-   "engagements": 5812
+   "engagements": 5813
   },
   {
    "date": "2026-12-18",
@@ -192,44 +192,70 @@
    "reseau": "Meta",
    "campaign_id": "120253815445060717",
    "libelle": "Sponsorisation LGB 2026",
-   "depense": 211.74,
-   "impressions": 47926,
-   "couverture": 43394,
-   "clics_lien": 1450,
-   "lectures_video": 22970,
-   "vues_video": 600,
-   "engagements": 9029
+   "depense": 501.59,
+   "impressions": 130089,
+   "couverture": 108854,
+   "clics_lien": 3725,
+   "lectures_video": 60614,
+   "vues_video": 1314,
+   "engagements": 21634
   },
   {
    "date": "2026-12-19",
    "reseau": "Meta",
    "campaign_id": "120253903584460717",
    "libelle": "Sponsorisation LGB 2026 (ENG)",
-   "depense": 60.61,
-   "impressions": 9124,
-   "couverture": 7741,
-   "clics_lien": 42,
-   "lectures_video": 7448,
-   "vues_video": 175,
-   "engagements": 1947
+   "depense": 165.45,
+   "impressions": 24479,
+   "couverture": 17687,
+   "clics_lien": 95,
+   "lectures_video": 20534,
+   "vues_video": 392,
+   "engagements": 5079
+  },
+  {
+   "date": "2026-12-20",
+   "reseau": "Meta",
+   "campaign_id": "120253815445060717",
+   "libelle": "Sponsorisation LGB 2026",
+   "depense": 139.81,
+   "impressions": 37931,
+   "couverture": 35533,
+   "clics_lien": 839,
+   "lectures_video": 11744,
+   "vues_video": 216,
+   "engagements": 4486
+  },
+  {
+   "date": "2026-12-20",
+   "reseau": "Meta",
+   "campaign_id": "120253903584460717",
+   "libelle": "Sponsorisation LGB 2026 (ENG)",
+   "depense": 53.57,
+   "impressions": 7390,
+   "couverture": 6385,
+   "clics_lien": 23,
+   "lectures_video": 5908,
+   "vues_video": 117,
+   "engagements": 1548
   }
  ],
  "plateformes": [
   {
    "plateforme": "Instagram",
    "reseau": "Meta",
-   "depense": 1363.36,
-   "impressions": 332751,
-   "couverture": 183073,
-   "clics_lien": 4546,
-   "vues_video": 1714,
-   "engagements": 28784
+   "depense": 1951.77,
+   "impressions": 475678,
+   "couverture": 252883,
+   "clics_lien": 7735,
+   "vues_video": 2978,
+   "engagements": 50587
   },
   {
    "plateforme": "Facebook",
    "reseau": "Meta",
-   "depense": 128.8,
-   "impressions": 46116,
+   "depense": 128.47,
+   "impressions": 46032,
    "couverture": 32067,
    "clics_lien": 2288,
    "vues_video": 0,
@@ -241,9 +267,9 @@
    "depense": 0.0,
    "impressions": 0,
    "couverture": 0,
-   "clics_lien": 0,
+   "clics_lien": 1,
    "vues_video": 0,
-   "engagements": 1
+   "engagements": 2
   }
  ],
  "ensembles": [
@@ -254,14 +280,14 @@
    "ensemble": "Interêt Biathlon",
    "publicite": "Vidéo Master",
    "budget": 1000.0,
-   "depense": 314.51,
-   "impressions": 46395,
-   "couverture": 24412,
-   "clics_lien": 196,
-   "lectures_video": 38588,
-   "vues_video": 745,
-   "engagements": 10326,
-   "frequence": 1.9
+   "depense": 472.92,
+   "impressions": 69140,
+   "couverture": 31432,
+   "clics_lien": 272,
+   "lectures_video": 57582,
+   "vues_video": 1079,
+   "engagements": 15006,
+   "frequence": 2.2
   },
   {
    "ensemble_id": "120253815445040717",
@@ -286,14 +312,14 @@
    "ensemble": "Carrousel KMSP",
    "publicite": "Carrousel J+1",
    "budget": 1745.0,
-   "depense": 896.94,
-   "impressions": 265051,
-   "couverture": 150760,
-   "clics_lien": 3735,
+   "depense": 1113.12,
+   "impressions": 335901,
+   "couverture": 178994,
+   "clics_lien": 4281,
    "lectures_video": 0,
    "vues_video": 0,
-   "engagements": 6250,
-   "frequence": 1.76
+   "engagements": 7099,
+   "frequence": 1.88
   },
   {
    "ensemble_id": "120253924633830717",
@@ -302,14 +328,14 @@
    "ensemble": "Capsule paid allez les bleus",
    "publicite": "Vidéo dark LGB",
    "budget": 3020.0,
-   "depense": 222.03,
-   "impressions": 41634,
-   "couverture": 37184,
-   "clics_lien": 1950,
-   "lectures_video": 40224,
-   "vues_video": 969,
-   "engagements": 13534,
-   "frequence": 1.12
+   "depense": 436.32,
+   "impressions": 91077,
+   "couverture": 75544,
+   "clics_lien": 4518,
+   "lectures_video": 89613,
+   "vues_video": 1899,
+   "engagements": 29808,
+   "frequence": 1.21
   }
  ]
 }
