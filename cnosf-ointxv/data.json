@@ -1,6 +1,6 @@
 {
  "client": "CNOSF",
- "maj": "2026-12-27T13:08:44+01:00",
+ "maj": "2026-12-28T15:52:43+01:00",
  "campagnes": [
   {
    "reseau": "Meta",
@@ -20,7 +20,7 @@
    "vues_video": 2300,
    "engagements": 33805,
    "frequence": 2.9,
-   "maj": "2026-12-27T13:08:44+01:00"
+   "maj": "2026-12-28T15:52:43+01:00"
   },
   {
    "reseau": "Meta",
@@ -32,15 +32,15 @@
    "debut": "2026-12-10",
    "fin": "2027-01-13",
    "budget": 5265.0,
-   "depense": 3890.53,
-   "impressions": 1027541,
-   "couverture": 503424,
-   "clics_lien": 26663,
-   "lectures_video": 446249,
-   "vues_video": 7997,
-   "engagements": 153185,
-   "frequence": 2.04,
-   "maj": "2026-12-27T13:08:44+01:00"
+   "depense": 4187.02,
+   "impressions": 1107661,
+   "couverture": 539969,
+   "clics_lien": 29743,
+   "lectures_video": 525261,
+   "vues_video": 9165,
+   "engagements": 176502,
+   "frequence": 2.05,
+   "maj": "2026-12-28T15:52:43+01:00"
   }
  ],
  "quotidien": [
@@ -351,41 +351,54 @@
    "depense": 258.43,
    "impressions": 63516,
    "couverture": 59829,
-   "clics_lien": 2431,
+   "clics_lien": 2432,
    "lectures_video": 62768,
    "vues_video": 1102,
-   "engagements": 20332
+   "engagements": 20334
   },
   {
    "date": "2026-12-27",
    "reseau": "Meta",
    "campaign_id": "120253815445060717",
    "libelle": "Sponsorisation LGB 2026",
-   "depense": 80.17,
-   "impressions": 18638,
-   "couverture": 17751,
-   "clics_lien": 725,
-   "lectures_video": 18095,
-   "vues_video": 328,
-   "engagements": 6057
+   "depense": 232.23,
+   "impressions": 56943,
+   "couverture": 56599,
+   "clics_lien": 2209,
+   "lectures_video": 56183,
+   "vues_video": 900,
+   "engagements": 17194
+  },
+  {
+   "date": "2026-12-28",
+   "reseau": "Meta",
+   "campaign_id": "120253815445060717",
+   "libelle": "Sponsorisation LGB 2026",
+   "depense": 144.43,
+   "impressions": 41815,
+   "couverture": 39049,
+   "clics_lien": 1595,
+   "lectures_video": 40924,
+   "vues_video": 596,
+   "engagements": 12178
   }
  ],
  "plateformes": [
   {
    "plateforme": "Instagram",
    "reseau": "Meta",
-   "depense": 4762.22,
-   "impressions": 1135678,
-   "couverture": 529565,
-   "clics_lien": 25016,
-   "vues_video": 10297,
-   "engagements": 184559
+   "depense": 5058.65,
+   "impressions": 1215775,
+   "couverture": 565805,
+   "clics_lien": 28096,
+   "vues_video": 11465,
+   "engagements": 207876
   },
   {
    "plateforme": "Facebook",
    "reseau": "Meta",
-   "depense": 128.29,
-   "impressions": 45980,
+   "depense": 128.35,
+   "impressions": 46003,
    "couverture": 32067,
    "clics_lien": 2288,
    "vues_video": 0,
@@ -458,14 +471,14 @@
    "ensemble": "Capsule paid allez les bleus",
    "publicite": "Vidéo dark LGB",
    "budget": 3020.0,
-   "depense": 2087.43,
-   "impressions": 451670,
-   "couverture": 264535,
-   "clics_lien": 19818,
-   "lectures_video": 446249,
-   "vues_video": 7997,
-   "engagements": 142633,
-   "frequence": 1.71
+   "depense": 2383.43,
+   "impressions": 531650,
+   "couverture": 302035,
+   "clics_lien": 22898,
+   "lectures_video": 525261,
+   "vues_video": 9165,
+   "engagements": 165929,
+   "frequence": 1.76
   }
  ]
 }
