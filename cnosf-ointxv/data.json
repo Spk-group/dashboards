@@ -1,6 +1,6 @@
 {
  "client": "CNOSF",
- "maj": "2026-12-31T14:30:09+01:00",
+ "maj": "2027-01-01T14:58:32+01:00",
  "campagnes": [
   {
    "reseau": "Meta",
@@ -12,15 +12,15 @@
    "debut": "2026-12-10",
    "fin": "2027-01-13",
    "budget": 5265.0,
-   "depense": 4802.5,
-   "impressions": 1283118,
-   "couverture": 586723,
-   "clics_lien": 36038,
-   "lectures_video": 698838,
-   "vues_video": 11686,
-   "engagements": 225265,
+   "depense": 4823.02,
+   "impressions": 1289191,
+   "couverture": 588060,
+   "clics_lien": 36275,
+   "lectures_video": 705165,
+   "vues_video": 11754,
+   "engagements": 226985,
    "frequence": 2.19,
-   "maj": "2026-12-31T14:30:09+01:00"
+   "maj": "2027-01-01T14:58:32+01:00"
   }
  ],
  "quotidien": [
@@ -302,31 +302,31 @@
    "reseau": "Meta",
    "campaign_id": "120253815445060717",
    "libelle": "Sponsorisation LGB 2026",
-   "depense": 115.66,
-   "impressions": 28913,
-   "couverture": 26625,
-   "clics_lien": 1089,
-   "lectures_video": 28232,
-   "vues_video": 484,
-   "engagements": 8868
+   "depense": 136.18,
+   "impressions": 34986,
+   "couverture": 32186,
+   "clics_lien": 1326,
+   "lectures_video": 34559,
+   "vues_video": 552,
+   "engagements": 10588
   }
  ],
  "plateformes": [
   {
    "plateforme": "Instagram",
    "reseau": "Meta",
-   "depense": 4674.21,
-   "impressions": 1237139,
-   "couverture": 559728,
-   "clics_lien": 33749,
-   "vues_video": 11685,
-   "engagements": 222834
+   "depense": 4694.76,
+   "impressions": 1243223,
+   "couverture": 561555,
+   "clics_lien": 33986,
+   "vues_video": 11753,
+   "engagements": 224554
   },
   {
    "plateforme": "Facebook",
    "reseau": "Meta",
-   "depense": 128.29,
-   "impressions": 45979,
+   "depense": 128.26,
+   "impressions": 45968,
    "couverture": 32067,
    "clics_lien": 2288,
    "vues_video": 0,
@@ -383,14 +383,14 @@
    "ensemble": "Capsule paid allez les bleus",
    "publicite": "Vidéo dark LGB",
    "budget": 3020.0,
-   "depense": 2999.4,
-   "impressions": 707247,
-   "couverture": 363083,
-   "clics_lien": 29193,
-   "lectures_video": 698838,
-   "vues_video": 11686,
-   "engagements": 214713,
-   "frequence": 1.95
+   "depense": 3019.92,
+   "impressions": 713320,
+   "couverture": 364536,
+   "clics_lien": 29430,
+   "lectures_video": 705165,
+   "vues_video": 11754,
+   "engagements": 216433,
+   "frequence": 1.96
   }
  ]
 }
